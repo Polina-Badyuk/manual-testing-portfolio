@@ -1,1 +1,12 @@
-# manual-testing-portfolio
+# Manual Testing Portfolio
+
+Ручное тестирование учебного интернет-магазина [Sauce Demo](https://www.saucedemo.com/).
+
+## Что здесь будет
+- Тест-план
+- Чек-лист
+- Тест-кейсы
+- Баг-репорты
+
+## Статус
+В работе. Черновик найденных багов: bugs-draft.md
